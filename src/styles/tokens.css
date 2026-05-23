@@ -1,0 +1,8 @@
+:root {
+  --color-brand-red: 220 38 38;
+  --color-brand-dark: 5 5 7;
+  --color-brand-charcoal: 13 13 16;
+  --color-brand-surface: 24 24 27;
+  --color-brand-line: 63 63 70;
+  --container-padding: clamp(1rem, 4vw, 2rem);
+}
